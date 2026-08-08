@@ -1,0 +1,26 @@
+{$APP_DOMAIN:localhost} {
+  encode zstd gzip
+
+  @api path /api/* /v1/* /anthropic/* /health/*
+  handle @api {
+    reverse_proxy api:4000 {
+      flush_interval -1
+      transport http {
+        read_timeout 10m
+        write_timeout 10m
+      }
+    }
+  }
+
+  handle {
+    reverse_proxy web:3000
+  }
+
+  header {
+    -Server
+    X-Content-Type-Options nosniff
+    X-Frame-Options DENY
+    Referrer-Policy strict-origin-when-cross-origin
+    Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  }
+}

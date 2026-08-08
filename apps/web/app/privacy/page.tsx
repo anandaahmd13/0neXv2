@@ -1,0 +1,1 @@
+export default function Privacy(){return <main className="container section"><div className="eyebrow">Legal</div><h1 style={{fontSize:56}}>Privasi</h1><p className="section-note">0neX-API menyimpan metadata request untuk metering dan keamanan. Isi prompt dan completion tidak dicatat secara default. Statistik publik selalu agregat.</p></main>}

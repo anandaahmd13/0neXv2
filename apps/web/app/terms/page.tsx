@@ -1,0 +1,1 @@
+export default function Terms(){return <main className="container section"><div className="eyebrow">Legal</div><h1 style={{fontSize:56}}>Ketentuan layanan</h1><p className="section-note">Penggunaan gateway wajib mematuhi kebijakan provider upstream dan hukum yang berlaku. Berbagi key, menyalahgunakan rate limit, atau mencoba mengakses credential upstream dilarang.</p></main>}

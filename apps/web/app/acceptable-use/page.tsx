@@ -1,0 +1,1 @@
+export default function Aup(){return <main className="container section"><div className="eyebrow">Legal</div><h1 style={{fontSize:56}}>Acceptable use</h1><p className="section-note">Dilarang menggunakan layanan untuk spam, malware, eksploitasi tanpa otorisasi, pelanggaran privasi, atau aktivitas yang dilarang oleh kebijakan OpenAI dan Anthropic.</p></main>}
