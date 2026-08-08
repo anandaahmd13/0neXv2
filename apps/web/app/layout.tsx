@@ -9,12 +9,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="id"><body>
-    <header className="container nav">
-      <Link href="/" className="brand"><span className="brand-mark">0X</span> 0neX-API</Link>
-      <nav className="nav-links" aria-label="Navigasi utama">
-        <Link href="/#packages">Paket</Link><Link href="/docs">Dokumentasi</Link><Link href="/status">Status</Link>
-        <Link href="/login" className="button ghost">Masuk</Link>
-      </nav>
+    <header className="nav">
+      <div className="nav-inner">
+        <Link href="/" className="brand"><span className="brand-mark">0X</span> 0neX-API</Link>
+        <nav className="nav-links" aria-label="Navigasi utama">
+          <Link href="/#packages">Paket</Link><Link href="/docs">Dokumentasi</Link><Link href="/status">Status</Link>
+          <Link href="/login" className="button ghost">Masuk</Link>
+        </nav>
+      </div>
     </header>
     {children}
   </body></html>;
